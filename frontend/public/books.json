@@ -6,8 +6,8 @@
       "category": "business",
       "trending": true,
       "coverImage": "book-1.png",
-      "oldPrice": 29.99,
-      "newPrice": 19.99
+      "oldPrice": 499,
+      "newPrice": 299
     },
     {
       "_id": 2,
@@ -16,28 +16,28 @@
       "category": "books",
       "trending": true,
       "coverImage": "book-2.png",
-      "oldPrice": 24.99,
-      "newPrice": 14.99
+      "oldPrice": 249,
+      "newPrice": 149
     },
     {
       "_id": 3,
-      "title": "Mastering SEO in 2024",
+      "title": "Mastering SEO in 2025",
       "description": "Tips and tricks to boost your SEO and rank higher on search engines.",
       "category": "marketing",
       "trending": true,
       "coverImage": "book-3.png",
-      "oldPrice": 39.99,
-      "newPrice": 29.99
+      "oldPrice": 399,
+      "newPrice": 299
     },
     {
       "_id": 4,
       "title": "Best eCommerce Platforms",
-      "description": "A comprehensive guide on choosing the best eCommerce platforms for 2024.",
+      "description": "A comprehensive guide on choosing the best eCommerce platforms for 2025.",
       "category": "business",
       "trending": false,
       "coverImage": "book-4.png",
-      "oldPrice": 49.99,
-      "newPrice": 39.99
+      "oldPrice": 499,
+      "newPrice": 399
     },
     {
       "_id": 5,
@@ -46,18 +46,18 @@
       "category": "books",
       "trending": true,
       "coverImage": "book-5.png",
-      "oldPrice": 19.99,
-      "newPrice": 9.99
+      "oldPrice": 299,
+      "newPrice": 199
     },
     {
       "_id": 6,
       "title": "Ultimate Guide to Digital Marketing",
-      "description": "A complete guide to digital marketing strategies for 2024.",
+      "description": "A complete guide to digital marketing strategies for 2025.",
       "category": "marketing",
       "trending": false,
       "coverImage": "book-6.png",
-      "oldPrice": 44.99,
-      "newPrice": 34.99
+      "oldPrice": 449,
+      "newPrice": 349
     },
     {
       "_id": 7,
@@ -66,8 +66,8 @@
       "category": "horror",
       "trending": true,
       "coverImage": "book-7.png",
-      "oldPrice": 59.99,
-      "newPrice": 49.99
+      "oldPrice": 599,
+      "newPrice": 499
     },
     {
       "_id": 8,
@@ -76,8 +76,8 @@
       "category": "fiction",
       "trending": true,
       "coverImage": "book-8.png",
-      "oldPrice": 21.99,
-      "newPrice": 16.99
+      "oldPrice": 219,
+      "newPrice": 169
     },
     {
       "_id": 9,
@@ -86,8 +86,8 @@
       "category": "adventure",
       "trending": false,
       "coverImage": "book-9.png",
-      "oldPrice": 27.99,
-      "newPrice": 18.99
+      "oldPrice": 279,
+      "newPrice": 189
     },
     {
       "_id": 10,
@@ -96,8 +96,8 @@
       "category": "fiction",
       "trending": true,
       "coverImage": "book-10.png",
-      "oldPrice": 14.99,
-      "newPrice": 10.99
+      "oldPrice": 249,
+      "newPrice": 149
     },
     {
       "_id": 11,
@@ -106,8 +106,8 @@
       "category": "fiction",
       "trending": true,
       "coverImage": "book-11.png",
-      "oldPrice": 32.99,
-      "newPrice": 25.99
+      "oldPrice": 329,
+      "newPrice": 259
     },
     {
       "_id": 12,
@@ -116,8 +116,8 @@
       "category": "business",
       "trending": true,
       "coverImage": "book-12.png",
-      "oldPrice": 19.99,
-      "newPrice": 9.99
+      "oldPrice": 299,
+      "newPrice": 199
     },
     {
       "_id": 13,
@@ -126,8 +126,8 @@
       "category": "horror",
       "trending": true,
       "coverImage": "book-13.png",
-      "oldPrice": 26.99,
-      "newPrice": 21.99
+      "oldPrice": 269,
+      "newPrice": 219
     },
     {
       "_id": 14,
@@ -136,8 +136,8 @@
       "category": "fiction",
       "trending": false,
       "coverImage": "book-14.png",
-      "oldPrice": 34.99,
-      "newPrice": 24.99
+      "oldPrice": 349,
+      "newPrice": 249
     },
     {
       "_id": 15,
@@ -146,8 +146,8 @@
       "category": "fiction",
       "trending": false,
       "coverImage": "book-15.png",
-      "oldPrice": 22.99,
-      "newPrice": 12.99
+      "oldPrice": 249,
+      "newPrice": 149
     },
     {
       "_id": 16,
@@ -156,8 +156,8 @@
       "category": "fiction",
       "trending": false,
       "coverImage": "book-16.png",
-      "oldPrice": 24.99,
-      "newPrice": 19.99
+      "oldPrice": 249,
+      "newPrice": 199
     },
     {
       "_id": 17,
@@ -166,8 +166,8 @@
       "category": "adventure",
       "trending": true,
       "coverImage": "book-17.png",
-      "oldPrice": 49.99,
-      "newPrice": 39.99
+      "oldPrice": 499,
+      "newPrice": 399
     },
     {
       "_id": 18,
@@ -176,8 +176,8 @@
       "category": "business",
       "trending": true,
       "coverImage": "book-18.png",
-      "oldPrice": 18.99,
-      "newPrice": 12.99
+      "oldPrice": 299,
+      "newPrice": 199
     },
     {
       "_id": 19,
@@ -186,8 +186,8 @@
       "category": "adventure",
       "trending": true,
       "coverImage": "book-19.png",
-      "oldPrice": 35.99,
-      "newPrice": 27.99
+      "oldPrice": 359,
+      "newPrice": 279
     },
     {
       "_id": 20,
@@ -196,8 +196,8 @@
       "category": "business",
       "trending": false,
       "coverImage": "book-20.png",
-      "oldPrice": 24.99,
-      "newPrice": 14.99
+      "oldPrice": 249,
+      "newPrice": 149
     }
   ]
   
