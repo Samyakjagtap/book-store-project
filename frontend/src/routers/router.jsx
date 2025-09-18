@@ -3,6 +3,7 @@ import App from "../App";
 import Home from "../pages/Home/home";
 import Login from "../components/Login";
 import Register from "../components/Register";
+import CartPage from "../pages/books/CartPage";
 
 const router = createBrowserRouter([
   {
@@ -28,6 +29,10 @@ const router = createBrowserRouter([
         {
             path: "/register",
             element: <div><Register/></div>
+        },
+        {
+            path: "/cart",
+            element: <CartPage/>
         }
     ]         
         },
