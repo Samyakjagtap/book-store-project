@@ -4,6 +4,7 @@ import Home from "../pages/Home/home";
 import Login from "../components/Login";
 import Register from "../components/Register";
 import CartPage from "../pages/books/CartPage";
+import CheckOutPage from "../pages/books/CheckOutPage";
 
 const router = createBrowserRouter([
   {
@@ -24,20 +25,22 @@ const router = createBrowserRouter([
         },
         {
             path: "/login",
-            element: <div><Login/></div>
+            element: <Login/>
         },
         {
             path: "/register",
-            element: <div><Register/></div>
+            element: <Register/>
         },
         {
             path: "/cart",
             element: <CartPage/>
-        }
-    ]         
         },
         {
-  },
+            path: "/checkout",
+            element: <CheckOutPage/>
+        }
+    ]
+  }
 ]);
 
 export default router;
