@@ -1,5 +1,6 @@
-const express = require('express')
-const app = express()
+const express = require('express');
+const app = express();
+const cors = require('cors');
 
 const mongoose = require('mongoose');
 
@@ -12,7 +13,7 @@ app.use(cors({
   origin: ['http://localhost:5173'],
   credentials: true
 }))
-
+ 
 //routes
 const bookRoutes = require('./src/books/book.route');
 app.use("/api/books", bookRoutes)
